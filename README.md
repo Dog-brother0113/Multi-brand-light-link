@@ -12,5 +12,4 @@
 <img width="1536" height="2048" alt="03-可视化布光画布" src="https://github.com/user-attachments/assets/10b82fd5-f608-45a0-a60d-3ffe69dc18ed" />
 <img width="1536" height="2048" alt="04-多轨灯光时间轴" src="https://github.com/user-attachments/assets/eb2081eb-6346-4180-8e92-6f825139287a" />
 <img width="1536" height="2048" alt="05-FX灯效与音律" src="https://github.com/user-attachments/assets/ab030950-ae45-40b6-a05e-cacf582ea7c4" />
-<img width="1536" height="2048" alt="06-免费开源与联系" src="https://github.com/user-attachments/assets/3104c245-7629-4eed-a04b-c4f1e60613ea" />
 
