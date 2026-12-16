@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "projectName": "蓝转红 · 从左到右",
+  "groups": [],
+  "stage": [],
+  "presets": [
+    {
+      "id": "blue",
+      "name": "蓝色",
+      "parameters": {
+        "mode": "hsi",
+        "hue": 215,
+        "saturation": 100,
+        "brightness": 65
+      }
+    },
+    {
+      "id": "red",
+      "name": "红色",
+      "parameters": {
+        "mode": "hsi",
+        "hue": 0,
+        "saturation": 100,
+        "brightness": 65
+      }
+    }
+  ],
+  "cues": [
+    {
+      "id": "blue-0",
+      "trackId": "fixture:tube-0",
+      "time": 0,
+      "presetId": "blue"
+    },
+    {
+      "id": "red-0",
+      "trackId": "fixture:tube-0",
+      "time": 2,
+      "presetId": "red",
+      "transition": {
+        "type": "crossfade",
+        "alignment": "start",
+        "duration": 1
+      }
+    },
+    {
+      "id": "blue-1",
+      "trackId": "fixture:tube-1",
+      "time": 0,
+      "presetId": "blue"
+    },
+    {
+      "id": "red-1",
+      "trackId": "fixture:tube-1",
+      "time": 3,
+      "presetId": "red",
+      "transition": {
+        "type": "crossfade",
+        "alignment": "start",
+        "duration": 1
+      }
+    },
+    {
+      "id": "blue-2",
+      "trackId": "fixture:tube-2",
+      "time": 0,
+      "presetId": "blue"
+    },
+    {
+      "id": "red-2",
+      "trackId": "fixture:tube-2",
+      "time": 4,
+      "presetId": "red",
+      "transition": {
+        "type": "crossfade",
+        "alignment": "start",
+        "duration": 1
+      }
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "tube-0",
+      "name": "左灯管",
+      "type": "tube",
+      "model": "RGB 灯管",
+      "brand": "通用",
+      "simulatedColor": "rgb",
+      "mode": "hsi",
+      "hue": 215,
+      "saturation": 100,
+      "brightness": 65,
+      "x": 30,
+      "y": 40,
+      "angle": 90
+    },
+    {
+      "id": "tube-1",
+      "name": "中灯管",
+      "type": "tube",
+      "model": "RGB 灯管",
+      "brand": "通用",
+      "simulatedColor": "rgb",
+      "mode": "hsi",
+      "hue": 215,
+      "saturation": 100,
+      "brightness": 65,
+      "x": 50,
+      "y": 40,
+      "angle": 90
+    },
+    {
+      "id": "tube-2",
+      "name": "右灯管",
+      "type": "tube",
+      "model": "RGB 灯管",
+      "brand": "通用",
+      "simulatedColor": "rgb",
+      "mode": "hsi",
+      "hue": 215,
+      "saturation": 100,
+      "brightness": 65,
+      "x": 70,
+      "y": 40,
+      "angle": 90
+    }
+  ]
+}

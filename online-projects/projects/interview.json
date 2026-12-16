@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "projectName": "访谈布光 · 三点布光",
+  "groups": [],
+  "stage": [
+    {
+      "id": "person",
+      "name": "受访者",
+      "kind": "actor",
+      "x": 50,
+      "y": 50
+    },
+    {
+      "id": "camera",
+      "name": "主机位",
+      "kind": "camera",
+      "x": 50,
+      "y": 85,
+      "angle": 270
+    }
+  ],
+  "presets": [],
+  "cues": [],
+  "fixtures": [
+    {
+      "id": "key",
+      "name": "主光",
+      "type": "spot",
+      "x": 26,
+      "y": 70,
+      "angle": 320,
+      "brightness": 65,
+      "temperature": 5200,
+      "brand": "通用",
+      "simulatedColor": "cct",
+      "mode": "cct"
+    },
+    {
+      "id": "fill",
+      "name": "补光",
+      "type": "panel",
+      "x": 74,
+      "y": 70,
+      "angle": 220,
+      "brightness": 30,
+      "temperature": 5200,
+      "brand": "通用",
+      "simulatedColor": "cct",
+      "mode": "cct"
+    },
+    {
+      "id": "rim",
+      "name": "轮廓光",
+      "type": "spot",
+      "x": 65,
+      "y": 25,
+      "angle": 121,
+      "brightness": 42,
+      "temperature": 3800,
+      "brand": "通用",
+      "simulatedColor": "cct",
+      "mode": "cct"
+    }
+  ]
+}

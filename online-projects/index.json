@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "interview",
+      "title": "花凛任务测试文件",
+      "description": "用主光、补光和轮廓光分离人物与背景，可在布光画布查看灯位。",
+      "tags": [
+        "花凛"
+      ],
+      "keywords": [
+        "花凛"
+      ],
+      "file": "projects/interview.json",
+      "links": {
+        "bilibili": "https://www.bilibili.com/video/BV1JWxH64EAY/?share_source=copy_web&vd_source=9f85057611d6f755f4705692f120eecf",
+        "douyin": "",
+        "xiaohongshu": ""
+      }
+    },
+    {
+      "id": "blue-red",
+      "title": "蓝转红 · 从左到右",
+      "description": "三盏虚拟 RGB 灯从第 2 秒开始依次由蓝转红，在时间轴上查看错开的切换点。",
+      "tags": [
+        "HSI",
+        "渐变",
+        "时间轴"
+      ],
+      "keywords": [
+        "变色",
+        "追逐",
+        "流水",
+        "过渡",
+        "灯管"
+      ],
+      "file": "projects/blue-red.json",
+      "links": {
+        "bilibili": "",
+        "douyin": "",
+        "xiaohongshu": ""
+      }
+    }
+  ]
+}
